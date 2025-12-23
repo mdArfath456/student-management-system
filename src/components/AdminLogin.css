@@ -1,0 +1,105 @@
+/* AdminLogin.css */
+.admin-login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    position: relative;
+    background: var(--bg-body);
+}
+
+.admin-login-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 3rem;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: var(--shadow-lg);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.admin-login-card h1 {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 2rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.admin-input {
+    width: 100%;
+    padding: 0.875rem;
+    background: #f1f5f9;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: #0f172a; /* dark slate for readable input text */
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.admin-input:focus {
+    border-color: var(--secondary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.1);
+}
+
+.admin-input::placeholder {
+    color: #64748b; /* muted placeholder color */
+    opacity: 1;
+}
+
+.admin-btn {
+    width: 100%;
+    padding: 0.875rem;
+    background: var(--secondary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.admin-btn:hover {
+    background: #475569;
+    /* Slate 600 */
+    transform: translateY(-1px);
+    box-shadow: var(--shadow);
+}
+
+.login-error {
+    color: #ef4444;
+    background: #fef2f2;
+    padding: 0.75rem;
+    border-radius: var(--radius-sm);
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    border: 1px solid #fee2e2;
+}
+
+.admin-links {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.admin-links a {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    transition: color 0.2s;
+    text-decoration: none;
+}
+
+.admin-links a:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+}

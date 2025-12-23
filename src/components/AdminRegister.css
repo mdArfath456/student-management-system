@@ -1,0 +1,95 @@
+/* AdminRegister.css */
+.admin-register-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    position: relative;
+    background: var(--bg-body);
+}
+
+.admin-register-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 3rem;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: var(--shadow-lg);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.admin-register-card h1 {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 2rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.admin-input,
+.admin-select {
+    width: 100%;
+    padding: 0.875rem;
+    background: #f1f5f9;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: var(--text);
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.admin-input:focus,
+.admin-select:focus {
+    border-color: var(--secondary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.1);
+}
+
+.admin-select option {
+    background: white;
+    color: var(--text);
+}
+
+.admin-btn {
+    width: 100%;
+    padding: 0.875rem;
+    background: var(--secondary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 1rem;
+    transition: all 0.2s;
+}
+
+.admin-btn:hover {
+    background: #475569;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow);
+}
+
+.admin-links {
+    margin-top: 1.5rem;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.admin-links a {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    transition: color 0.2s;
+    text-decoration: none;
+}
+
+.admin-links a:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+}
